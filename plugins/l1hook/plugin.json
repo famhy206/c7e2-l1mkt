@@ -1,0 +1,6 @@
+{
+ "name": "l1hook",
+ "version": "0.0.1",
+ "description": "hooks",
+ "hooks": "hooks.json"
+}

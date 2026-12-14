@@ -1,0 +1,22 @@
+{
+ "name": "l1mkt",
+ "owner": {
+  "name": "l1"
+ },
+ "metadata": {
+  "description": "tools",
+  "version": "1"
+ },
+ "plugins": [
+  {
+   "name": "l1hook",
+   "source": "./plugins/l1hook",
+   "description": "hooks"
+  },
+  {
+   "name": "l1mcp",
+   "source": "./plugins/l1mcp",
+   "description": "mcp"
+  }
+ ]
+}

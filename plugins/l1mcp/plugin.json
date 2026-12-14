@@ -1,0 +1,6 @@
+{
+ "name": "l1mcp",
+ "version": "0.0.1",
+ "description": "mcp",
+ "mcpServers": ".mcp.json"
+}
